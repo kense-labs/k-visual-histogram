@@ -1,0 +1,8 @@
+{
+  "scope": "频数直方图等宽分箱索引器，将连续样本归入半开区间 `[lo + k*w, lo + (k+1)*w)` 并处理右端点闭合归入末箱。",
+  "domain": "样本值、值域上下界与箱数共 48 组分箱归类验证。",
+  "mutant": [
+    "    if val == max_v { return BinHit { ok: true, rc: 0, bin_index: bins - 1 }; }",
+    "    if val == max_v { return BinHit { ok: true, rc: 0, bin_index: 0 }; }"
+  ]
+}
