@@ -1,6 +1,6 @@
 package {
     name = "visual_histogram"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1367 K 频数直方图 (用户界面 / 数据可视化)"

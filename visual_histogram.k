@@ -1,7 +1,7 @@
 namespace visual_histogram;
 
 import std;
-import .internal.core;
+import .internal.visual_histogram_core;
 
 struct BinHit {
     ok:        bool = false,
@@ -20,7 +20,7 @@ fn count_bins(val: i64, min_v: i64, max_v: i64, bins: i64) -> BinHit {
     if bins <= 0 || max_v <= min_v {
         return BinHit { ok: false, rc: 1, .. };
     }
-    if !core::in_bounds(val, min_v, max_v) {
+    if !visual_histogram_core::in_bounds(val, min_v, max_v) {
         return BinHit { ok: false, rc: 2, .. };
     }
     if val == max_v { return BinHit { ok: true, rc: 0, bin_index: bins - 1 }; }
