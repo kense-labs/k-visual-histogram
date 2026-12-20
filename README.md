@@ -1,6 +1,6 @@
 # k-visual-histogram
 
-K1367 · 频数直方图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1367 · 频数直方图 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 频数直方图等宽分箱索引器，将连续样本归入半开区间 `[lo + k*w, lo + (k+1)*w)` 并处理右端点闭合归入末箱。
 
@@ -11,7 +11,7 @@ K1367 · 频数直方图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import visual_histogram;`：
 
 ```sh
-k add kense-labs/k-visual-histogram --version "^0.1.0"
+k add kense-labs/k-visual-histogram --version "^0.1.1"
 k lock
 k audit
 ```
